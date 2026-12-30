@@ -1,0 +1,21 @@
+{
+ "id": 126,
+ "slug": "dks-import-motors",
+ "name": "DKS Import Motors",
+ "size": "Small",
+ "sector": "Auto repair shop",
+ "niche": "auto",
+ "location": "Queen's Hwy, Freeport, Grand Bahama",
+ "phone": "(242) 439-2650",
+ "current_site": "http://www.dksimportmotors.com/",
+ "web_link": "http://www.dksimportmotors.com/",
+ "web_kind": "own-site",
+ "rating": 3.7,
+ "review_count": 21,
+ "maps_id": "0x8927288405a6e5d1:0xfba3bb1fc3e0f8b7",
+ "source": "Maps search",
+ "found_on": "2026-12-30",
+ "batch": "found",
+ "tier": "A",
+ "score": 13
+}

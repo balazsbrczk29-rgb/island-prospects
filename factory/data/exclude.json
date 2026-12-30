@@ -1,0 +1,35 @@
+{
+ "why": "Never prospects. Matched against the normalised name, or anywhere in the website address.",
+ "names": [
+  "the galley bar restaurant",
+  "xquisite yacht center hotel",
+  "fair play lounge"
+ ],
+ "website_contains": [
+  "xquisite.center",
+  "restavia.co",
+  "estatiq.co",
+  "nosirov.com"
+ ],
+ "chains": [
+  "kfc",
+  "burger king",
+  "wendys",
+  "dominos",
+  "subway",
+  "starbucks",
+  "dunkin",
+  "marcos pizza",
+  "sbarro",
+  "napa auto parts",
+  "marriott",
+  "hilton",
+  "hyatt",
+  "sandals",
+  "royalton",
+  "western union",
+  "scotiabank",
+  "cibc",
+  "rbc"
+ ]
+}

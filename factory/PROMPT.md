@@ -1,3 +1,5 @@
+> **History. Superseded on 30 Dec by `/RUN.md` and `/DESIGN.md`.** Do not follow this file.
+
 # Master prompt: Bahamas website concept factory, generation 2
 
 ## FIRST: factory/GUIDE.md is the authority (Nov 21)

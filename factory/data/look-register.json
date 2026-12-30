@@ -1,0 +1,740 @@
+{
+ "abaco-boat-rental": {
+  "ground": "cream",
+  "face": "Bricolage",
+  "desktop": {
+   "photo": 6,
+   "controls": 2,
+   "words": 235,
+   "h1": 41,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 0,
+   "controls": 1,
+   "words": 114,
+   "h1": 34,
+   "label_covers": 0
+  }
+ },
+ "anna-s-wedding-planning-consulting": {
+  "ground": "cream",
+  "face": "Libre Caslon",
+  "desktop": {
+   "photo": 37,
+   "controls": 0,
+   "words": 56,
+   "h1": 89,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 23,
+   "controls": 0,
+   "words": 42,
+   "h1": 46,
+   "label_covers": 0
+  }
+ },
+ "armoured-express-ltd": {
+  "ground": "cream",
+  "face": "Libre Franklin",
+  "desktop": {
+   "photo": 0,
+   "controls": 2,
+   "words": 245,
+   "h1": 60,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 0,
+   "controls": 0,
+   "words": 69,
+   "h1": 42,
+   "label_covers": 0
+  }
+ },
+ "bahamas-bridal-affairs": {
+  "ground": "cream",
+  "face": "Fraunces",
+  "desktop": {
+   "photo": 17,
+   "controls": 7,
+   "words": 149,
+   "h1": 64,
+   "label_covers": 4
+  },
+  "phone": {
+   "photo": 0,
+   "controls": 2,
+   "words": 64,
+   "h1": 42,
+   "label_covers": 0
+  }
+ },
+ "bahamas-business-solutions-limited": {
+  "ground": "cream",
+  "face": "Instrument Serif",
+  "desktop": {
+   "photo": 0,
+   "controls": 1,
+   "words": 134,
+   "h1": 78,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 0,
+   "controls": 1,
+   "words": 73,
+   "h1": 46,
+   "label_covers": 0
+  }
+ },
+ "bahamas-choice-real-estate": {
+  "ground": "cream",
+  "face": "Newsreader",
+  "desktop": {
+   "photo": 58,
+   "controls": 4,
+   "words": 169,
+   "h1": 42,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 23,
+   "controls": 4,
+   "words": 71,
+   "h1": 30,
+   "label_covers": 2
+  }
+ },
+ "bahamas-hot-mix-co": {
+  "ground": "white",
+  "face": "Space Grotesk",
+  "desktop": {
+   "photo": 1,
+   "controls": 4,
+   "words": 176,
+   "h1": 51,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 0,
+   "controls": 3,
+   "words": 85,
+   "h1": 34,
+   "label_covers": 2
+  }
+ },
+ "bahamas-rum-cake-factory": {
+  "ground": "cream",
+  "face": "Bricolage",
+  "desktop": {
+   "photo": 35,
+   "controls": 2,
+   "words": 64,
+   "h1": 86,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 29,
+   "controls": 2,
+   "words": 56,
+   "h1": 35,
+   "label_covers": 2
+  }
+ },
+ "bell-channel-club-marina": {
+  "ground": "cream",
+  "face": "Fraunces",
+  "desktop": {
+   "photo": 66,
+   "controls": 1,
+   "words": 100,
+   "h1": 56,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 13,
+   "controls": 1,
+   "words": 98,
+   "h1": 38,
+   "label_covers": 1
+  }
+ },
+ "bluff-house-beach-resort-marina": {
+  "ground": "cream",
+  "face": "Caslon",
+  "desktop": {
+   "photo": 43,
+   "controls": 0,
+   "words": 115,
+   "h1": 63,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 30,
+   "controls": 0,
+   "words": 67,
+   "h1": 34,
+   "label_covers": 3
+  }
+ },
+ "bvg-design-services": {
+  "ground": "cream",
+  "face": "Newsreader",
+  "desktop": {
+   "photo": 1,
+   "controls": 5,
+   "words": 201,
+   "h1": 88,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 2,
+   "controls": 2,
+   "words": 73,
+   "h1": 46,
+   "label_covers": 1
+  }
+ },
+ "cape-santa-maria-beach-resort": {
+  "ground": "cream",
+  "face": "Bodoni",
+  "desktop": {
+   "photo": 5,
+   "controls": 2,
+   "words": 139,
+   "h1": 64,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 5,
+   "controls": 2,
+   "words": 123,
+   "h1": 43,
+   "label_covers": 0
+  }
+ },
+ "cheryl-s-bahamas-taxi-and-tours": {
+  "ground": "white",
+  "face": "Syne",
+  "desktop": {
+   "photo": 19,
+   "controls": 2,
+   "words": 69,
+   "h1": 68,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 14,
+   "controls": 2,
+   "words": 38,
+   "h1": 52,
+   "label_covers": 1
+  }
+ },
+ "conch-inn-marina": {
+  "ground": "cream",
+  "face": "Newsreader",
+  "desktop": {
+   "photo": 1,
+   "controls": 8,
+   "words": 235,
+   "h1": 64,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 0,
+   "controls": 5,
+   "words": 72,
+   "h1": 38,
+   "label_covers": 5
+  }
+ },
+ "digitech-bahamas": {
+  "ground": "cream",
+  "face": "Sora",
+  "desktop": {
+   "photo": 24,
+   "controls": 4,
+   "words": 199,
+   "h1": 52,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 28,
+   "controls": 2,
+   "words": 40,
+   "h1": 34,
+   "label_covers": 2
+  }
+ },
+ "donny-s-boat-rentals-marina": {
+  "ground": "cool white",
+  "face": "Bricolage Grotesque",
+  "desktop": {
+   "photo": 49,
+   "controls": 5,
+   "words": 110,
+   "h1": 50,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 38,
+   "controls": 1,
+   "words": 77,
+   "h1": 40,
+   "label_covers": 3
+  }
+ },
+ "fernandez-bay-village": {
+  "ground": "cream",
+  "face": "Petrona",
+  "desktop": {
+   "photo": 47,
+   "controls": 4,
+   "words": 134,
+   "h1": 70,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 32,
+   "controls": 1,
+   "words": 56,
+   "h1": 40,
+   "label_covers": 0
+  }
+ },
+ "firefly-sunset-resort": {
+  "ground": "cream",
+  "face": "Gloock",
+  "desktop": {
+   "photo": 58,
+   "controls": 4,
+   "words": 150,
+   "h1": 44,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 24,
+   "controls": 3,
+   "words": 99,
+   "h1": 32,
+   "label_covers": 2
+  }
+ },
+ "greenwood-beach-resort": {
+  "ground": "cream",
+  "face": "Noto Serif",
+  "desktop": {
+   "photo": 26,
+   "controls": 3,
+   "words": 129,
+   "h1": 107,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 26,
+   "controls": 3,
+   "words": 54,
+   "h1": 59,
+   "label_covers": 0
+  }
+ },
+ "gunite-pools-bahamas": {
+  "ground": "white",
+  "face": "Instrument Sans",
+  "desktop": {
+   "photo": 55,
+   "controls": 3,
+   "words": 71,
+   "h1": 56,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 34,
+   "controls": 0,
+   "words": 41,
+   "h1": 42,
+   "label_covers": 0
+  }
+ },
+ "harding-lee-company": {
+  "ground": "cream",
+  "face": "Newsreader",
+  "desktop": {
+   "photo": 1,
+   "controls": 1,
+   "words": 130,
+   "h1": 48,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 0,
+   "controls": 1,
+   "words": 69,
+   "h1": 32,
+   "label_covers": 1
+  }
+ },
+ "hideaways-at-palm-bay": {
+  "ground": "cream",
+  "face": "Fraunces",
+  "desktop": {
+   "photo": 29,
+   "controls": 6,
+   "words": 79,
+   "h1": 164,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 12,
+   "controls": 6,
+   "words": 66,
+   "h1": 74,
+   "label_covers": 3
+  }
+ },
+ "hope-town-inn-marina": {
+  "ground": "cream",
+  "face": "Fraunces",
+  "desktop": {
+   "photo": 47,
+   "controls": 1,
+   "words": 180,
+   "h1": 69,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 31,
+   "controls": 1,
+   "words": 92,
+   "h1": 51,
+   "label_covers": 2
+  }
+ },
+ "island-marine-covering-ltd": {
+  "ground": "cream",
+  "face": "Bitter",
+  "desktop": {
+   "photo": 30,
+   "controls": 5,
+   "words": 142,
+   "h1": 53,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 33,
+   "controls": 2,
+   "words": 44,
+   "h1": 40,
+   "label_covers": 0
+  }
+ },
+ "lighthouse-marina": {
+  "ground": "cream",
+  "face": "Schibsted Grotesk",
+  "desktop": {
+   "photo": 38,
+   "controls": 2,
+   "words": 138,
+   "h1": 75,
+   "label_covers": 2
+  },
+  "phone": {
+   "photo": 26,
+   "controls": 1,
+   "words": 68,
+   "h1": 44,
+   "label_covers": 0
+  }
+ },
+ "majestic-tours": {
+  "ground": "cream",
+  "face": "Playfair",
+  "desktop": {
+   "photo": 12,
+   "controls": 1,
+   "words": 222,
+   "h1": 100,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 26,
+   "controls": 0,
+   "words": 50,
+   "h1": 64,
+   "label_covers": 5
+  }
+ },
+ "man-o-war-marina": {
+  "ground": "cream",
+  "face": "Newsreader",
+  "desktop": {
+   "photo": 23,
+   "controls": 5,
+   "words": 130,
+   "h1": 60,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 29,
+   "controls": 4,
+   "words": 61,
+   "h1": 28,
+   "label_covers": 7
+  }
+ },
+ "maximum-security-patrol-services-ltd": {
+  "ground": "cool white",
+  "face": "Red Hat",
+  "desktop": {
+   "photo": 0,
+   "controls": 4,
+   "words": 145,
+   "h1": 50,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 0,
+   "controls": 1,
+   "words": 71,
+   "h1": 38,
+   "label_covers": 1
+  }
+ },
+ "nassau-glass-co-ltd": {
+  "ground": "white",
+  "face": "Newsreader",
+  "desktop": {
+   "photo": 31,
+   "controls": 7,
+   "words": 114,
+   "h1": 46,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 26,
+   "controls": 3,
+   "words": 63,
+   "h1": 34,
+   "label_covers": 6
+  }
+ },
+ "ocean-west-boutique-hotel": {
+  "ground": "cream",
+  "face": "Prata",
+  "desktop": {
+   "photo": 28,
+   "controls": 1,
+   "words": 69,
+   "h1": 50,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 28,
+   "controls": 2,
+   "words": 64,
+   "h1": 37,
+   "label_covers": 1
+  }
+ },
+ "orange-creek-inn": {
+  "ground": "cool white",
+  "face": "Newsreader",
+  "desktop": {
+   "photo": 19,
+   "controls": 4,
+   "words": 130,
+   "h1": 82,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 20,
+   "controls": 4,
+   "words": 30,
+   "h1": 44,
+   "label_covers": 0
+  }
+ },
+ "pigeon-cay-beach-club": {
+  "ground": "cream",
+  "face": "Newsreader",
+  "desktop": {
+   "photo": 42,
+   "controls": 3,
+   "words": 158,
+   "h1": 42,
+   "label_covers": 8
+  },
+  "phone": {
+   "photo": 32,
+   "controls": 3,
+   "words": 66,
+   "h1": 30,
+   "label_covers": 0
+  }
+ },
+ "pro-tech-security-service-ltd": {
+  "ground": "cool white",
+  "face": "Instrument Sans",
+  "desktop": {
+   "photo": 52,
+   "controls": 4,
+   "words": 117,
+   "h1": 56,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 33,
+   "controls": 3,
+   "words": 49,
+   "h1": 24,
+   "label_covers": 3
+  }
+ },
+ "romora-bay-resort-marina": {
+  "ground": "cream",
+  "face": "Bodoni Moda",
+  "desktop": {
+   "photo": 49,
+   "controls": 3,
+   "words": 106,
+   "h1": 52,
+   "label_covers": 2
+  },
+  "phone": {
+   "photo": 33,
+   "controls": 3,
+   "words": 52,
+   "h1": 40,
+   "label_covers": 5
+  }
+ },
+ "runaway-hill-club": {
+  "ground": "cool white",
+  "face": "Castoro",
+  "desktop": {
+   "photo": 24,
+   "controls": 7,
+   "words": 154,
+   "h1": 51,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 36,
+   "controls": 3,
+   "words": 55,
+   "h1": 39,
+   "label_covers": 1
+  }
+ },
+ "schooner-bay-marina": {
+  "ground": "cool white",
+  "face": "Ibarra Real Nova",
+  "desktop": {
+   "photo": 33,
+   "controls": 5,
+   "words": 133,
+   "h1": 81,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 15,
+   "controls": 5,
+   "words": 68,
+   "h1": 44,
+   "label_covers": 2
+  }
+ },
+ "sea-spray-resort-marina": {
+  "ground": "cream",
+  "face": "Fraunces",
+  "desktop": {
+   "photo": 53,
+   "controls": 4,
+   "words": 86,
+   "h1": 69,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 19,
+   "controls": 4,
+   "words": 75,
+   "h1": 42,
+   "label_covers": 1
+  }
+ },
+ "slim-s-upholstery": {
+  "ground": "cream",
+  "face": "Gloock",
+  "desktop": {
+   "photo": 26,
+   "controls": 4,
+   "words": 103,
+   "h1": 58,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 23,
+   "controls": 2,
+   "words": 49,
+   "h1": 37,
+   "label_covers": 0
+  }
+ },
+ "stella-maris-resort-club": {
+  "ground": "cool white",
+  "face": "Goudy",
+  "desktop": {
+   "photo": 33,
+   "controls": 6,
+   "words": 164,
+   "h1": 49,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 35,
+   "controls": 5,
+   "words": 40,
+   "h1": 39,
+   "label_covers": 0
+  }
+ },
+ "swain-s-cay-lodge": {
+  "ground": "cream",
+  "face": "Alegreya",
+  "desktop": {
+   "photo": 5,
+   "controls": 6,
+   "words": 188,
+   "h1": 52,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 0,
+   "controls": 6,
+   "words": 97,
+   "h1": 37,
+   "label_covers": 0
+  }
+ },
+ "thermoset-roofing-bahamas-ltd": {
+  "ground": "cream",
+  "face": "Hanken Grotesk",
+  "desktop": {
+   "photo": 14,
+   "controls": 3,
+   "words": 150,
+   "h1": 63,
+   "label_covers": 0
+  },
+  "phone": {
+   "photo": 22,
+   "controls": 0,
+   "words": 71,
+   "h1": 42,
+   "label_covers": 3
+  }
+ }
+}

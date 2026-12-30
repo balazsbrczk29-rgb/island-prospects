@@ -1,3 +1,5 @@
+> **Superseded on 30 Dec by `/DESIGN.md` and `/RUN.md`.** Still useful: section 2 (what a job spec answers) and 3b.3 (inspect.mjs). "The core tool is the hero" is withdrawn: it produced 41 pages that open with a form.
+
 # The guide (Nov 21): purpose first, then design
 
 This is the one document that decides how a site is built. Where any skill, playbook, archetype or checklist

@@ -1,0 +1,21 @@
+{
+ "id": 110,
+ "slug": "pier-one",
+ "name": "Pier one",
+ "size": "Small",
+ "sector": "Restaurant",
+ "niche": "food-events",
+ "location": "G69F+5W, Wild Goose Town, Grand Bahama",
+ "phone": "(242) 602-0984",
+ "current_site": null,
+ "web_link": null,
+ "web_kind": "none",
+ "rating": 4.5,
+ "review_count": 171,
+ "maps_id": "0x892725bdddd48695:0x500f6329a7c7edec",
+ "source": "Maps search",
+ "found_on": "2026-12-30",
+ "batch": "found",
+ "tier": "A",
+ "score": 97
+}

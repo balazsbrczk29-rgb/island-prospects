@@ -1,20 +1,17 @@
 # Island Previews: website concept factory
 
-This repo produces **concept preview websites** for 100 Bahamian businesses (list in `factory/data/prospects.json`).
+This repo produces **concept preview websites** for Bahamian businesses (the first 100 in `factory/data/prospects.json`, newly found ones in `factory/data/discovered/`).
 Each site is a sales asset: Balazs shows it to the owner to win a $500-$1,000+ rebuild contract.
 GitHub Pages serves the repo root, so `/<slug>/index.html` becomes `https://<owner>.github.io/<repo>/<slug>/`.
 
-## The authority (Nov 21)
-**`factory/GUIDE.md` decides how every site is built: purpose first (an approved job spec in `factory/jobspecs/<slug>.md`), the core tool as the hero, keep what worked, a side-by-side critic.** Where the skills, playbooks or archetype dealing disagree, GUIDE.md wins. Only approved specs are built.
+## Read these two, in this order (30 Dec)
+1. **`DESIGN.md`**: the design standard. It wins over GUIDE.md, every skill, playbook, checklist and job spec.
+2. **`RUN.md`**: the whole pipeline, from finding a business to the drafted email, and what each run does.
 
-## Your job in a session
-Work the shared queue (`node factory/tools/batch.mjs pending N`), one business at a time. **Immediately before starting each business, run `node factory/tools/batch.mjs claim <slug>`. If it prints SKIP, another session has it: move on.** The full unattended brief is `factory/PROMPT.md`.
-Read `.claude/skills/site-factory/SKILL.md` (order of work), `.claude/skills/site-playbooks/SKILL.md` plus your one playbook (the creative brief and tested immersive recipes), and `.claude/skills/art-director/SKILL.md` (design judgment and verification) before your first business. Nothing else needs reading up front.
+Everything else is a toolbox you open for one section when you need it: `.claude/skills/site-playbooks` (recipes), `art-director/references/imagery.md` (photo prompts),
+`craft-checklist.md` (polish), `site-factory/references/components.md` (concept label, SEO, fonts). Do not read them up front.
 
-**Generation 2.** The first 55 sites shared one template and the first generation-2 attempt looked like paperwork; all are being rebuilt. The art-director skill lists what went wrong. Never reproduce it.
-
-## The bar
-Portfolio work a top studio would show, for this business's real buyer. The SAME kind of site the business needs (its row in `factory/audit/<slug>.json`: a shop stays a shop, booking stays booking), far better than today. Built around one big idea about the business's real world, executed so the owner has never seen anything like it in the Bahamas: extraordinary photography, type and layout, living photographs and film as standard; real-time 3D is the premium tier, used only where it explains the product (contractors, industrial) or the arrival is the product (marinas). Polished to `.claude/skills/art-director/references/craft-checklist.md`, and smooth on a phone (no lag, no layout shift). Unlike any competitor's site in this repo. Before designing you LOOK at the business's current site and two award-level references (`factory/tools/look.mjs`); you perfect the first screen before building the rest; a critic subagent that sees the real page and the references must score every line 4/5 or higher.
+**This repo is public.** Never commit an email address found for outreach, a contact person, a pitch, a draft or a reply here. Those live in the private outreach repo (`factory/OUTREACH.md`).
 
 ## Priority and saving
 The queue orders by audit priority: A (SMEs with no site or a weak one), B (SMEs with a decent site), C (SMEs with real webshops or listings), D (enterprises, government, media, associations). Rerolls jump ahead. Every finished business is pushed immediately, so if credits run out, everything completed so far is already live and saved.

@@ -1,8 +1,9 @@
 // Usage: node factory/tools/readme.mjs  -> rewrites the "All sites" table in README.md from prospects.json + factory/status/*.json
 import fs from 'node:fs'; import path from 'node:path';
+import { loadProspects } from './lib-prospects.mjs';
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const cfg = JSON.parse(fs.readFileSync(path.join(root, 'factory/config.json'), 'utf8'));
-const P = JSON.parse(fs.readFileSync(path.join(root, 'factory/data/prospects.json'), 'utf8'));
+const P = loadProspects(root);
 const st = s => { try { return JSON.parse(fs.readFileSync(path.join(root, 'factory/status', s + '.json'), 'utf8')); } catch { return null; } };
 const rows = P.map(p => ({ p, s: st(p.slug) }));
 const label = s => !s ? 'not built' : s.state === 'skipped' ? 'skipped' : s.jobspec_built ? 'upgraded' : s.state === 'building' ? 'building now' : 'older version';

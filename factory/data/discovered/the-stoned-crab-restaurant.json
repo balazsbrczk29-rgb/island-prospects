@@ -1,0 +1,21 @@
+{
+ "id": 104,
+ "slug": "the-stoned-crab-restaurant",
+ "name": "The Stoned Crab Restaurant",
+ "size": "Small",
+ "sector": "Crab house",
+ "niche": "food-events",
+ "location": "Taino Beach West Freeport Grand Bahama",
+ "phone": "(242) 602-1010",
+ "current_site": "http://thestonedcrabbahamas.com/",
+ "web_link": "http://thestonedcrabbahamas.com/",
+ "web_kind": "own-site",
+ "rating": 4.6,
+ "review_count": 613,
+ "maps_id": "0x8926d82f896483fb:0x438f6d6061e2c57c",
+ "source": "Maps search",
+ "found_on": "2026-12-30",
+ "batch": "found",
+ "tier": "A",
+ "score": 60
+}

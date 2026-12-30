@@ -1,0 +1,21 @@
+{
+ "id": 103,
+ "slug": "bernies-tiki-hut",
+ "name": "Bernie's Tiki Hut",
+ "size": "Small",
+ "sector": "Seafood restaurant",
+ "niche": "food-events",
+ "location": "Freeport, Grand Bahama",
+ "phone": "(242) 804-3067",
+ "current_site": "https://berniestikihut.com/",
+ "web_link": "https://berniestikihut.com/",
+ "web_kind": "own-site",
+ "rating": 4.8,
+ "review_count": 213,
+ "maps_id": "0x8927278f735da137:0x2da1a344b14c0ba",
+ "source": "Maps search",
+ "found_on": "2026-12-30",
+ "batch": "found",
+ "tier": "A",
+ "score": 58
+}

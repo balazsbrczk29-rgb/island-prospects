@@ -1,0 +1,21 @@
+{
+ "id": 113,
+ "slug": "merport-bistro",
+ "name": "Merport Bistro",
+ "size": "Small",
+ "sector": "Restaurant",
+ "niche": "food-events",
+ "location": "3 merport building one town center Freeport Grand Bahama",
+ "phone": "(242) 602-7506",
+ "current_site": "https://merportbistro.net/",
+ "web_link": "https://merportbistro.net/",
+ "web_kind": "own-site",
+ "rating": 4.7,
+ "review_count": 224,
+ "maps_id": "0x892727d4281bcd67:0xc183b59e1e99a031",
+ "source": "Maps search",
+ "found_on": "2026-12-30",
+ "batch": "found",
+ "tier": "A",
+ "score": 59
+}

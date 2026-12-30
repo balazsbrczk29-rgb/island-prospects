@@ -1,0 +1,21 @@
+{
+ "id": 124,
+ "slug": "johnsons-auto",
+ "name": "Johnson's Auto",
+ "size": "Small",
+ "sector": "Auto repair shop",
+ "niche": "auto",
+ "location": "G8V2+23G, Freeport, Grand Bahama",
+ "phone": "(242) 727-4603",
+ "current_site": null,
+ "web_link": null,
+ "web_kind": "none",
+ "rating": null,
+ "review_count": 0,
+ "maps_id": "0x892729006ad2296b:0x52c8457a98d21189",
+ "source": "Maps search",
+ "found_on": "2026-12-30",
+ "batch": "found",
+ "tier": "A",
+ "score": 55
+}

@@ -1,0 +1,21 @@
+{
+ "id": 119,
+ "slug": "la-auto-care",
+ "name": "LA Auto Care",
+ "size": "Small",
+ "sector": "Auto repair shop",
+ "niche": "auto",
+ "location": "Logwood Rd, Freeport, Grand Bahama",
+ "phone": "(242) 822-0075",
+ "current_site": "https://laautocare242.com/",
+ "web_link": "https://laautocare242.com/",
+ "web_kind": "own-site",
+ "rating": 5,
+ "review_count": 3,
+ "maps_id": "0x89272960b36f247d:0x3397c70b88d25876",
+ "source": "Maps search",
+ "found_on": "2026-12-30",
+ "batch": "found",
+ "tier": "A",
+ "score": 21
+}

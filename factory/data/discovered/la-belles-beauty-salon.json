@@ -1,0 +1,21 @@
+{
+ "id": 141,
+ "slug": "la-belles-beauty-salon",
+ "name": "La Belle's Beauty Salon",
+ "size": "Small",
+ "sector": "Hair salon",
+ "niche": "beauty-wellness",
+ "location": "Downtown, 4a W Atlantic Dr, Freeport, Grand Bahama",
+ "phone": "(242) 352-2231",
+ "current_site": null,
+ "web_link": null,
+ "web_kind": "none",
+ "rating": 4.5,
+ "review_count": 30,
+ "maps_id": "0x892727816a04c7cd:0xe69727a0a24a505e",
+ "source": "Maps search",
+ "found_on": "2026-12-30",
+ "batch": "found",
+ "tier": "A",
+ "score": 90
+}

@@ -1,3 +1,5 @@
+> **History. Superseded on 30 Dec by `/RUN.md` and `/DESIGN.md`.** Do not follow this file.
+
 # Handoff (2026-11-08, evening)
 
 For a new orchestrator session: read this, then CLAUDE.md, factory/PROMPT.md, the site-factory and

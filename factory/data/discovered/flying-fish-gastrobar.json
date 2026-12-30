@@ -1,0 +1,21 @@
+{
+ "id": 107,
+ "slug": "flying-fish-gastrobar",
+ "name": "Flying Fish GastroBar",
+ "size": "Small",
+ "sector": "Restaurant",
+ "niche": "food-events",
+ "location": "1 Seahorse Road Box F 42555, Freeport, Grand Bahama",
+ "phone": "(242) 801-5052",
+ "current_site": "http://www.flyingfishbahamas.com/",
+ "web_link": "http://www.flyingfishbahamas.com/",
+ "web_kind": "own-site",
+ "rating": 4.6,
+ "review_count": 570,
+ "maps_id": "0x8926d816cb1482b5:0xaf9229d92e62f7e6",
+ "source": "Maps search",
+ "found_on": "2026-12-30",
+ "batch": "found",
+ "tier": "A",
+ "score": 60
+}

@@ -1,59 +1,43 @@
-# <Business>: design.md (written by the builder after the job spec, before any code)
-Save as `factory/web/sites/<slug>/design.md`. This is the art direction a top studio would hand its developer.
-The site is generated FROM this document. A vague design.md produces a template site, so be exact.
+# <Business>: design.md
+Written after the job spec and before any code. Save as `factory/web/sites/<slug>/design.md`. Exact values only: a vague line here becomes a template on the page.
 
-## 1. The idea in one paragraph
-What the visitor feels on screen 1, and how the core tool makes the job effortless.
+Standard: v3
+Opening: O_
+Moment: <the one thing people will describe to a friend>
+(add `First screen: type-led` only for law, finance, institutions)
 
-## 2. Inspirations (named, from memory, no screenshots needed)
-2 or 3 award-level sites or products whose specific moves you borrow, and what exactly you take from each. For example:
-- "Aman: the booking bar sits in the photograph."
-- "Airbnb: cards rise when dates change."
-- "Apple: one sentence per screen."
+## 1. Why someone wants this
+One sentence, in the customer's words. Then the one line on screen 1 (at most 9 words).
 
-Also take the reference lists in `site-playbooks/playbooks/<type>.md` and `factory/references.md`.
+## 2. References (opened in a browser today)
+- Reference: <url> | what I saw | the one decision I take | what I do not copy
+- Reference: <url> | ...
+- Their current site or social page: <url> | what works and stays | what fails
 
-## 3. Tokens (every value is used; nothing outside them)
-- **Type:** display face and text face (self-hosted @fontsource), and why they suit THIS business. Then the scale: 6 steps from caption to hero (for example 14 / 17 / 20 / 28 / 44 / 80), leading and tracking per step. Display tracking is -0.02 to -0.04em.
-- **Colour (OKLCH):**
-  - ground, surface, ink, muted ink (≥ 4.5:1 on the ground), line;
-  - one accent, reserved for primary actions;
-  - one field colour for one or two sections.
-- **Space:** a 4/8 scale. Section padding desktop/phone, grid columns and gutter, maximum text measure (≤ 70ch).
-- **Shape:** radii (inner = outer minus padding), borders, shadows (soft, used at most once or twice).
-- **Motion:** easing (for example cubic-bezier(.22,1,.36,1)). Durations: 150 to 250 ms feedback, 400 to 700 ms reveals, 0.8 to 1.6 s scene moves. What staggers and by how much, and the reduced-motion fallback.
+## 3. Photographs (DESIGN.md section 5)
+| Slot | Source and class A/B/C/D | Native px | Crop and focus | Alt text |
+|---|---|---|---|---|
+Style lock for generated images: <one sentence, pasted into every prompt>
 
-## 4. Screens (desktop and phone), one block per screen
-For each screen:
-- the purpose;
-- the exact layout: grid columns, what sits where, image crop and native size;
-- the headline copy (specific, sourced);
-- the primary action;
-- the phone version: what reorders and what collapses.
+## 4. Colour and type
+- Three real colours and where each was seen.
+- Ground, field, ink, muted, accent (OKLCH). Ground family and how many sites use it (`look-register.json`).
+- Display and text face, the voice they give this owner, how many sites use the display face.
+- Scale in px, desktop and phone.
 
-Screen 1 must show the product and the working core tool.
+## 5. Phone, screen by screen (written first)
+For each: job, what fills it, exact copy, action.
 
-## 5. The core tool: interaction spec
-- Inputs and their defaults.
-- States: empty, filled, loading, result, error.
-- What animates on change, and how. Use origin-aware, interruptible animation.
-- Keyboard and touch behaviour.
-- Where it hands off: booking engine URL, WhatsApp text, email.
-- Exact numbers and formulas, from the spec's sourced prices.
+## 6. Desktop, screen by screen
+For each: job, image and crop, grid, exact copy, action. Mark dense or quiet: they alternate.
 
-## 6. Signature details (the 10/10 layer)
-3 to 6 micro-details that make it feel hand-made for this business. For example:
-- the total ticking with tabular numbers;
-- a photo that eases into place when a cottage is chosen;
-- the arrival sign that writes the visitor's name;
-- a map route drawing in an arc.
+## 7. The tool (screen 2)
+Inputs, defaults, states (empty, filled, result, error), sourced numbers and formulas, where it hands off (engine, WhatsApp text, call, email).
 
-## 7. Photography plan
-- Every image: source URL, NATIVE width x height, where it goes, crop focus, alt text.
-- Never shown wider than native. Set width/height attributes to the native size.
-- One consistent grade.
+## 8. The Moment and motion
+Trigger, what moves, duration, easing, reduced-motion version.
 
-## 8. Self-review before coding (answer in writing)
-- Does screen 1 sell the product, and could a visitor complete the job without scrolling?
-- Run the craft checklist A1 to A20, line by line. Which items does this design already satisfy, and which need care?
-- Is this unmistakably THIS business, and different from its competitors in the repo?
+## 9. Self-check, in writing
+- Cover the name: could this be a competitor? What makes it only theirs?
+- Which three choices would a template never make?
+- Which line of DESIGN.md is this design weakest on, and what did I change because of it?

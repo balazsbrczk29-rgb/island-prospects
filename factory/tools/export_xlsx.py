@@ -7,6 +7,8 @@ from openpyxl.styles import Font, Alignment, PatternFill
 root = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 cfg = json.load(open(os.path.join(root, 'factory/config.json')))
 P = json.load(open(os.path.join(root, 'factory/data/prospects.json')))
+import glob
+P += [json.load(open(f)) for f in sorted(glob.glob(os.path.join(root, 'factory/data/discovered/*.json')))]
 S = {}
 for f in glob.glob(os.path.join(root, 'factory/status/*.json')):
     s = json.load(open(f)); S[s['slug']] = s

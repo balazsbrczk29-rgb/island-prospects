@@ -4,11 +4,12 @@
 //   node factory/tools/batch.mjs claim <slug> -> mark a business as being built (push it right away) so parallel resume sessions don't collide
 import fs from 'node:fs';
 import path from 'node:path';
+import { loadProspects } from './lib-prospects.mjs';
 import { execSync } from 'node:child_process';
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 // Global pause: while factory/PAUSE exists, nothing can be claimed and the queue is empty, so running workers finish their current site and stop.
 if (fs.existsSync(path.join(root, 'factory/PAUSE')) && ['claim', 'pending', 'review'].includes(process.argv[2])) { console.log('PAUSED: factory/PAUSE exists (' + fs.readFileSync(path.join(root, 'factory/PAUSE'), 'utf8').trim() + '). Do not start any new business or review. Finish and publish the site you are on (or push its WIP), then end the run.'); process.exit(3); }
-const all = JSON.parse(fs.readFileSync(path.join(root, 'factory/data/prospects.json'), 'utf8'));
+const all = loadProspects(root);
 const cfg = JSON.parse(fs.readFileSync(path.join(root, 'factory/config.json'), 'utf8'));
 const stFile = s => path.join(root, 'factory/status', s + '.json');
 const status = s => fs.existsSync(stFile(s)) ? JSON.parse(fs.readFileSync(stFile(s), 'utf8')) : null;
@@ -18,7 +19,7 @@ const audit = fs.existsSync(auditDir) ? Object.fromEntries(fs.readdirSync(auditD
 const size = r => ({ Small: 0, Medium: 1, Large: 2 })[r.size] ?? 1;   // easy (small) businesses first within a priority
 const prio = slug => ({ A: 0, B: 1, C: 2, D: 3 })[audit[slug]?.priority] ?? 1.5;   // unaudited sits between B and C
 const GEN = 2;   // generation 2 = rebuilt with the art-director pipeline; generation-1 'built' sites are pending again
-const needsWork = s => !s || !s.jobspec_built;   // GUIDE.md: anything not yet built to an approved job spec
+const needsWork = s => !s || (s.state !== 'skipped' && s.standard !== 'v3');   // DESIGN.md: anything not yet built to standard v3
 if (mode === 'active') {   // number of live building claims (each worker session holds one); used to cap parallel workers
   const dir = path.join(root, 'factory/status');
   const n = fs.readdirSync(dir).filter(f => f.endsWith('.json')).map(f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')))
@@ -46,9 +47,9 @@ let rows;
 if (mode === 'pending') {
   const n = parseInt(process.argv[3] || '5', 10);
   const stale = ms => Date.now() - new Date(ms).getTime() > 1.5 * 3600 * 1000;   // a "building" claim older than 2.5h = crashed session
-  const approved = slug => { try { return /^Status:\s*approved/i.test(fs.readFileSync(path.join(root, 'factory/jobspecs', slug + '.md'), 'utf8')); } catch { return false; } };
+  const approved = slug => { try { return /^Status:\s*(auto-)?approved/i.test(fs.readFileSync(path.join(root, 'factory/jobspecs', slug + '.md'), 'utf8')); } catch { return false; } };
   // GUIDE.md: only businesses with a job spec approved by Balazs are built; built-to-spec sites carry status.jobspec_built
-  rows = all.filter(r => { const s = status(r.slug); if (!approved(r.slug)) return false; if (s && s.state === 'building' && !stale(s.claimed_at)) return false; return !(s && s.jobspec_built); }).sort((a, b) => ((status(b.slug)?.reroll ? 1 : 0) - (status(a.slug)?.reroll ? 1 : 0)) || (prio(a.slug) - prio(b.slug)) || (size(a) - size(b))).slice(0, n); // rerolls first, then prospects.json priority order
+  rows = all.filter(r => { const s = status(r.slug); if (!approved(r.slug)) return false; if (s && s.state === 'building' && !stale(s.claimed_at)) return false; return needsWork(s); }).sort((a, b) => ((status(b.slug)?.reroll ? 1 : 0) - (status(a.slug)?.reroll ? 1 : 0)) || ((status(a.slug)?.jobspec_built ? 1 : 0) - (status(b.slug)?.jobspec_built ? 1 : 0)) || ((b.score || 0) - (a.score || 0)) || (prio(a.slug) - prio(b.slug)) || (size(a) - size(b))).slice(0, n); // rerolls, then never-built, then rebuilds; by score, then audit priority
   console.log(`PENDING (top ${n} by priority). For EACH: run "node factory/tools/batch.mjs claim <slug>" immediately before you start it, then build and publish it.`);
 } else {
   const b = mode.padStart(2, '0');

@@ -2,6 +2,7 @@
 // Serves the repo locally, blocks outside network, screenshots mobile + desktop, runs checks.
 import fs from 'node:fs';
 import path from 'node:path';
+import { loadProspects } from './lib-prospects.mjs';
 import http from 'node:http';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
@@ -12,7 +13,7 @@ const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../.
 const slug = process.argv[2];
 if (!slug || !fs.existsSync(path.join(root, slug, 'index.html'))) { console.error('Usage: qa.mjs <slug> (folder with index.html)'); process.exit(2); }
 const outDir = path.join(root, 'factory/qa', slug); fs.mkdirSync(outDir, { recursive: true });
-const prospect = JSON.parse(fs.readFileSync(path.join(root, 'factory/data/prospects.json'), 'utf8')).find(p => p.slug === slug) || {};
+const prospect = loadProspects(root).find(p => p.slug === slug) || {};
 
 const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp' };
 const server = http.createServer((req, res) => {

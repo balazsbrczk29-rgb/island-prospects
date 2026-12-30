@@ -1,3 +1,5 @@
+> **History. Superseded on 30 Dec by `/RUN.md` and `/DESIGN.md`.** Do not follow this file.
+
 You are building ONE concept website in the repo balazsbrczk29-rgb/island-prospects (your working directory is a git worktree of it). Business: the business. Balazs (the owner of the project) is live and waiting for results. Work autonomously and record decisions in the business's status notes.
 
 ## Direction for this site

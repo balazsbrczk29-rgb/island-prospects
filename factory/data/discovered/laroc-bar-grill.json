@@ -1,0 +1,21 @@
+{
+ "id": 112,
+ "slug": "laroc-bar-grill",
+ "name": "Laroc Bar & Grill",
+ "size": "Small",
+ "sector": "Bar & grill",
+ "niche": "food-events",
+ "location": "Sea Fan Ln, Freeport, Grand Bahama",
+ "phone": "(242) 602-5621",
+ "current_site": null,
+ "web_link": "https://gimmeeats.com/eat/la-roc-grill-grand-bahama",
+ "web_kind": "rented-page",
+ "rating": 4.4,
+ "review_count": 174,
+ "maps_id": "0x8926d94ac6fe4981:0x8e4f5443bb27293d",
+ "source": "Maps search",
+ "found_on": "2026-12-30",
+ "batch": "found",
+ "tier": "A",
+ "score": 84
+}

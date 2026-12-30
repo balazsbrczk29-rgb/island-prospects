@@ -1,0 +1,21 @@
+{
+ "id": 106,
+ "slug": "zorbas-greek-restaurant",
+ "name": "Zorbas Greek Restaurant",
+ "size": "Small",
+ "sector": "Greek restaurant",
+ "niche": "food-events",
+ "location": "Port Lucaya Marketplace, Sea Horse Rd, Freeport, Grand Bahama",
+ "phone": "(242) 373-6137",
+ "current_site": null,
+ "web_link": null,
+ "web_kind": "none",
+ "rating": 4.5,
+ "review_count": 842,
+ "maps_id": "0x8926d8118f913045:0x80da3724cb361f67",
+ "source": "Maps search",
+ "found_on": "2026-12-30",
+ "batch": "found",
+ "tier": "A",
+ "score": 100
+}

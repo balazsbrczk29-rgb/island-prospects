@@ -1,0 +1,21 @@
+{
+ "id": 101,
+ "slug": "banana-bay",
+ "name": "Banana Bay",
+ "size": "Small",
+ "sector": "Caribbean restaurant",
+ "niche": "food-events",
+ "location": "GCRG+XCV, Fortune Bay Dr, Freeport, Grand Bahama",
+ "phone": "(242) 373-2960",
+ "current_site": null,
+ "web_link": "https://gimmeeats.com/eat/banana-bay",
+ "web_kind": "rented-page",
+ "rating": 4.6,
+ "review_count": 870,
+ "maps_id": "0x8926d74925718b51:0x63e4224571ece222",
+ "source": "Maps search",
+ "found_on": "2026-12-30",
+ "batch": "found",
+ "tier": "A",
+ "score": 87
+}

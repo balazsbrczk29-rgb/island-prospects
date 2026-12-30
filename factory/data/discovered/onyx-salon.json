@@ -1,0 +1,21 @@
+{
+ "id": 140,
+ "slug": "onyx-salon",
+ "name": "Onyx Salon",
+ "size": "Small",
+ "sector": "Beauty salon",
+ "niche": "beauty-wellness",
+ "location": "W Beach Rd, Freeport, Grand Bahama",
+ "phone": "(242) 824-8980",
+ "current_site": null,
+ "web_link": "https://book.heygoldie.com/Onyxsalon",
+ "web_kind": "rented-page",
+ "rating": 5,
+ "review_count": 25,
+ "maps_id": "0x89272757054d0b21:0x407b497cdd28990f",
+ "source": "Maps search",
+ "found_on": "2026-12-30",
+ "batch": "found",
+ "tier": "A",
+ "score": 76
+}

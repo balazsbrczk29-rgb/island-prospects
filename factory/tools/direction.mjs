@@ -5,8 +5,9 @@
 //   node factory/tools/direction.mjs --sheet           table of every dealt direction
 import fs from 'node:fs';
 import path from 'node:path';
+import { loadProspects } from './lib-prospects.mjs';
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
-const all = JSON.parse(fs.readFileSync(path.join(root, 'factory/data/prospects.json'), 'utf8'));
+const all = loadProspects(root);
 const dir = path.join(root, 'factory/directions');
 fs.mkdirSync(dir, { recursive: true });
 

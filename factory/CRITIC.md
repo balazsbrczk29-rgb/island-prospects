@@ -1,3 +1,5 @@
+> **History. Superseded on 30 Dec by `/RUN.md` and `/DESIGN.md`.** Do not follow this file.
+
 # Critic brief: follow factory/GUIDE.md section 4 (gate 1 purpose, then gate 2 craft). Give the critic the job spec, PREVIOUS and NEW screenshots and how the core tool behaves.
 
 The older material below is reference only; where it conflicts with GUIDE.md, the guide wins.

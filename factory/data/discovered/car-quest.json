@@ -1,0 +1,21 @@
+{
+ "id": 122,
+ "slug": "car-quest",
+ "name": "Car Quest",
+ "size": "Small",
+ "sector": "Auto parts store",
+ "niche": "auto",
+ "location": "9a Oak St, Freeport, Grand Bahama",
+ "phone": "(242) 602-0940",
+ "current_site": null,
+ "web_link": null,
+ "web_kind": "none",
+ "rating": 4.3,
+ "review_count": 207,
+ "maps_id": "0x8927287fdf6a0075:0xe59e706048093c15",
+ "source": "Maps search",
+ "found_on": "2026-12-30",
+ "batch": "found",
+ "tier": "A",
+ "score": 90
+}
