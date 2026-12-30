@@ -3,10 +3,23 @@
 One run does this without asking Balazs anything. He appears once, at the end, to approve emails.
 Design rules: `DESIGN.md`. Hard rules: `CLAUDE.md`. Nothing else needs reading up front.
 
-## Before anything: can you see?
-Open `https://www.contramar.com.mx` in a browser tool (cloud browser, built-in browser or Chrome) and take a screenshot.
-**No browser, or no photographs in the picture: stop the run and say so.** Forty-one sites were built blind and all of them show it.
-Then `bash factory/tools/setup.sh | tail -3` and `git pull --rebase`.
+## The budget (credits are money)
+Earlier checks opened live pages in a browser tool. Each visit returned up to 44,000 characters of page structure for one useful picture. That is finished.
+
+| Step | Allowed per site |
+|---|---|
+| Browser tools | **none** (only the hand audit of an existing site in step A4) |
+| Pictures looked at | **5**: one photo sheet, one sheet of the opening, one of the page, one after each of at most two fix rounds |
+| Research calls | 12 new, 4 for a rebuild |
+| Image generation | one set, one repair round |
+| Critic | one subagent, one re-score |
+| Reading | CLAUDE.md, DESIGN.md, HOW-CLAUDE-COMPOSES.md, one type file, imagery.md section 3. Nothing else |
+
+Pipe every tool through `tail -25`. Text checks first, always; a picture only when they pass.
+**Stop early.** If the photo sheet has no strong opening picture, stop there: status `skipped`. That is the cheapest moment to be right.
+
+## Before anything: can you see photographs?
+Run `python3 factory/tools/photos.py test <file with one photo URL of this site>`. If it prints BLOCKED, stop the run and tell Balazs which domains to allow. Never design blind.
 
 ## A. Find (only when `prospect.mjs list` shows fewer than 10)
 1. Firecrawl `alexandria_library_read`, provider `firecrawl-maps`, capability `businesses/search`, options
@@ -26,18 +39,18 @@ Write `factory/jobspecs/<slug>.md` from the template. Give it to one fresh subag
 Fix what it finds, then set the first line to `Status: auto-approved`. Push, then `batch.mjs claim <slug>`.
 
 ## D. Design, then build
-1. Open two references and the current site. Write `factory/web/sites/<slug>/design.md` from `factory/DESIGN-TEMPLATE.md`.
-2. Get the photographs first (DESIGN.md section 5) and **look at every one at full size**. A weak opening photo is replaced now, not after the build.
-3. Build screen 1 only, phone then desktop. `node factory/tools/build-site.mjs <slug>`, then `node factory/tools/gate.mjs <slug>` until it passes.
-   Never pass by hiding things (invisible inputs, text as an image, tiny type). The gate measures; the critic judges.
-4. Build the rest. `inspect.mjs`, `interact.mjs`, `qa.mjs`: no failures.
-5. Checkpoint to `wip/<slug>` at every step above.
+1. List every candidate photo URL in a text file, run `photos.py <slug> <list>`, look at the one sheet. Generate only what is missing, add it, look once more.
+2. Write `factory/web/sites/<slug>/design.md` from the template with the type file open. No code before it is complete.
+3. Build the opening only. `build-site.mjs`, `gate.mjs`, then `sheet.mjs` and one look. Rework until it creates desire.
+   Never pass the gate by hiding things (invisible inputs, text as an image, one giant invisible word). The gate measures; the critic judges.
+4. Build the rest. `gate.mjs`, `inspect.mjs`, `interact.mjs`, `qa.mjs` until nothing fails. Text only.
+5. Checkpoint to `wip/<slug>` after every step.
 
-## E. Judge on the real page
-1. `bash factory/tools/publish.sh --review <slug>` puts it at `/review-<slug>/`. Wait for it to load in the browser.
-2. A fresh critic subagent follows DESIGN.md section 12 on that link. At most two fix rounds, re-scored each time.
-3. Write the status file: `"state":"built"`, `"standard":"v3"`, `"jobspec_built":true`, `"critic_v3":{"desire":,"photography":,"type":,"composition":,"colour":,"tool":,"phone":,"evidence":""}`.
-4. `bash factory/tools/publish.sh <slug>`. It refuses if the gate fails or any score is under 4. Then the site is `needs-review` and you move on. Never edit a score to get through.
+## E. Judge once, fix, publish
+1. `sheet.mjs <slug>`, then the critic (DESIGN.md section 12). Fix, re-score once.
+2. Status file: `"state":"built"`, `"standard":"v3"`, `"jobspec_built":true`, `"critic_v3":{"desire":,"photography":,"type":,"composition":,"colour":,"tool":,"phone":,"evidence":""}`.
+3. `bash factory/tools/publish.sh <slug>`. It refuses if the gate fails or any score is under 4: then the site is `needs-review` and you move on. Never edit a score to get through.
+(`publish.sh --review` still exists for showing Balazs a page before it goes live. Do not use it for checking.)
 
 ## F. Contact and draft
 Follow `factory/OUTREACH.md`: find the address the business itself published, write the email, `outreach.mjs check`. **Draft only. A run never sends.**
@@ -48,4 +61,4 @@ At most 3 sites a run, then stop: quality falls as the context fills. On a usage
 Finish with one message: sites published (link and lowest score), sites held back and why, emails waiting for approval.
 
 ## Every tenth site
-Open the last ten first screens side by side. If you can describe two of them with the same sentence, name the habit, add it to DESIGN.md section 1 or 6, and rebuild the weaker one.
+Put the last ten `sheet.jpg` openings into one picture. If you can describe two of them with the same sentence, name the habit, add it to DESIGN.md section 1 or 6, and rebuild the weaker one.

@@ -1,7 +1,7 @@
 # DESIGN.md: the standard every site is built to
 
 This is the only design authority. Where GUIDE.md, a skill, a playbook, a job spec or a checklist disagrees, this file wins.
-How a site moves through the factory is in `RUN.md`. Hard rules (truth, concept label, noindex) are in `CLAUDE.md`.
+Read with it: `design/HOW-CLAUDE-COMPOSES.md` (the habits to break) and exactly one file from `design/types/` (the trade). How a site moves through the factory is in `RUN.md`. Hard rules (truth, concept label, noindex) are in `CLAUDE.md`.
 
 ## 1. What was wrong with the first 41 sites (measured 30 Dec 2026)
 Every one was checked, scored 4 or 5 by a critic, and published. Then we looked at them the way an owner does:
@@ -116,19 +116,31 @@ Most owners will open the link on WhatsApp or email on a phone. Design that scre
 Call, WhatsApp and directions within one thumb. Targets 44 px. A bottom bar appears only after screen 1 and hides over the contact section.
 Reserve the bottom-left corner for the concept label on every screen: nothing priced or clickable there.
 
-## 11. References: look, then steal one decision from each
-Before design.md, open two references from `factory/references.md` in a real browser and their current site. For each write one line:
-`Reference: <url> | what I saw | the ONE decision I am taking | what I am not copying`.
-Take structure, scale and restraint. Never copy a layout, image, text or brand element.
+## 11. References
+The type file and `factory/references.md` hold what was seen on real sites, so nobody pays to look again. Do not browse references for every site.
+A new reference is opened once, by one session, written down as one row, and never opened again.
 
 ## 12. The critic
-A fresh subagent that did not build the site. It gets the live review link, not a description. It opens the page and the two references in the browser, phone first.
-**It may not start until `gate.mjs` passes**, and it answers in this order:
+A fresh subagent that did not build the site. It gets exactly four things: `/tmp/shots/<slug>/sheet.jpg` (one picture of the whole page), the gate output, design.md, and the "Fails if" lines of the type file. No browser, no source code, no other screenshots.
+**It may not start until `gate.mjs` passes and `sheet.mjs` shows every photograph**, and it answers in this order:
 1. **Five-second test.** After 5 seconds on the phone: what do they sell, and do I want it? Write both. A vague answer fails.
-2. **Which one is the template?** Put our first screen beside the two references. Rank all three. Ours last by a clear margin fails.
+2. **Name the habit.** Which of the seven habits in HOW-CLAUDE-COMPOSES.md is still visible? Point at the screen. Two or more fails.
 3. **Swap test.** Replace the name with a competitor's. If the page still works, it fails.
-4. **Does it work?** Use the tool, tap call, open the menu, on the phone.
+4. **Does it work?** Read the `interact.mjs` result: every control answered, every hand-off has the right number and text.
 5. **Score 1 to 5** with evidence for each number ("photo fills the screen, but the plate is soft at the edge"): desire, photography, type, composition, colour, tool, phone.
    3 is competent. 4 means a studio would put it in its portfolio. 5 is rare. A score without a visible reason counts as 2.
 
 Publish at 4 or more on every line. Two fix rounds at most, always re-scored on the new page. Still below: state `needs-review`, not published, and no email.
+
+## 13. What a $5,000 site does that a $500 one does not
+Design gets the meeting; this keeps it. Every concept has all of it, working, unless marked (paid build).
+- **One real tool** that finishes the visitor's job, with every state designed: empty, partly filled, ready, closed, impossible, sent.
+- **It knows the time.** Open or closed, next opening, season, cut-off, in `America/Nassau`.
+- **The message writes itself.** WhatsApp, email or their booking page receives everything the owner needs to answer once.
+- **The link looks good when shared.** Its own 1200x630 image and title: the owner first sees the site as a WhatsApp preview.
+- **It is fast on island mobile data.** First screen under 700 KB, largest image visible within 2.5 s, no layout shift, no font flash.
+- **It works for everyone.** Keyboard, screen reader, contrast, 44 px targets, reduced motion.
+- **It can be found.** Real title, description and schema for the trade; answers to the three questions people type.
+- **The small places are finished too.** 404, focus, selection colour, loading, print for menus and price lists.
+- **The owner can change it.** All prices, hours and items sit in one data file. (Paid build: an edit screen, saved to Supabase.)
+- **It shows results.** (Paid build: calls, WhatsApp taps and bookings counted, one monthly email.)

@@ -1,7 +1,6 @@
 # References
 
-**How to look:** the shell cannot reach these sites. Use a browser tool: the built-in browser, Chrome, or the cloud browser (`mcp__remote-browser__*`).
-`look.mjs` works only if the session's network allows the domain. If no browser is available, do not build: set the site aside.
+**Do not browse these for every site.** One session opens a new reference once and adds its row. Everyone else reads the row.
 Take one decision from each reference, never the layout, images or words.
 
 ## Balazs's picks (these win over everything below)

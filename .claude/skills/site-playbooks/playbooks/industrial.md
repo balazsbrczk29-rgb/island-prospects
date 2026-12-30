@@ -1,3 +1,5 @@
+> **Superseded for design by `/design/types/`.** Use only for the SEO section and the names of code recipes.
+
 # Playbook: industrial and B2B (ports, shipyards, fuel and energy, brewing, distribution, heavy industry)
 
 ## 1. The business and the buyer

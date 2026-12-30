@@ -53,6 +53,24 @@ async function measure(slug, page, vp) {
   });
   await pg.close(); return m;
 }
+async function compose(slug, page) {   // whole-page habits (design/HOW-CLAUDE-COMPOSES.md), desktop, text only
+  const pg = await browser.newPage({ viewport: VP.desktop });
+  const html = fs.readFileSync(path.join(root, slug, page), 'utf8'), dims = {};
+  for (const m of html.matchAll(/<img\b[^>]*>/g)) { const g = a => (m[0].match(new RegExp(`\\b${a}="([^"]*)"`)) || [])[1]; if (g('src')) dims[g('src').replace(/&amp;/g, '&')] = [g('width') || 1600, g('height') || 1000]; }
+  await pg.route('**/*', r => { const u = r.request().url(); if (u.startsWith(base)) return r.continue(); if (r.request().resourceType() !== 'image') return r.abort(); const [w, h] = dims[u] || [1600, 1000]; return r.fulfill({ contentType: 'image/svg+xml', body: `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"/>` }); });
+  await pg.goto(`${base}/${slug}/${page}`, { waitUntil: 'load' }); await pg.waitForTimeout(1200);
+  const m = await pg.evaluate(() => {
+    const cs = getComputedStyle, W = innerWidth, vis = e => { const r = e.getBoundingClientRect(); return r.width > 4 && r.height > 4 && cs(e).visibility !== 'hidden'; };
+    const heads = [...document.querySelectorAll('h2')].filter(vis), txt = heads.map(h => h.innerText.trim().replace(/\s+/g, ' '));
+    const wide = [...document.querySelectorAll('img,video,canvas')].filter(e => vis(e) && e.getBoundingClientRect().width >= W * .95 && e.getBoundingClientRect().height > 300).length;
+    const starts = heads.map(h => { const r = document.createRange(); r.selectNodeContents(h); return Math.round(r.getBoundingClientRect().left / 60); });
+    const top = Math.max(0, ...Object.values(starts.reduce((a, x) => (a[x] = (a[x] || 0) + 1, a), {})));
+    const big = Math.max(0, ...[...document.querySelectorAll('body *')].filter(e => vis(e) && !e.closest('#concept-ribbon') && [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())).map(e => parseFloat(cs(e).fontSize)));
+    const secs = [...document.querySelectorAll('section')].filter(e => vis(e) && !e.parentElement.closest('section')).map(e => e.getBoundingClientRect().height).filter(h => h > 200);
+    return { wide, heads: heads.length, period: txt.filter(t => /\.$/.test(t)).length, sameStart: heads.length ? top / heads.length : 0, big, body: parseFloat(cs(document.querySelector('p') || document.body).fontSize), ratio: secs.length ? Math.max(...secs) / Math.min(...secs) : 0, words: document.body.innerText.split(/\s+/).length };
+  });
+  await pg.close(); return m;
+}
 const family = s => { const [r, g, b] = s.split(',').map(Number); if (Number.isNaN(b)) return 'photo'; const mx = Math.max(r, g, b), mn = Math.min(r, g, b); if (mx < 90) return 'dark'; if (mn > 225) return r - b >= 5 ? 'cream' : (b - r >= 3 || g - r >= 2) ? 'cool white' : 'white'; if (mn > 200 && r - b >= 5) return 'cream'; return mx - mn < 12 ? 'grey' : 'colour'; };
 const face = f => f.replace(/\s*(Variable|Fallback|Display|Text)$/i, '').trim();
 const VP = { desktop: { width: 1440, height: 900 }, phone: { width: 390, height: 844 } };
@@ -86,11 +104,22 @@ if (arg === '--all') {
     say(m.filled <= 2, `${m.filled} filled coloured buttons (max 2: one action, may repeat in the header)`);
     say(!m.covered.length, `concept label covers ${m.covered.length ? '"' + m.covered[0] + '"' : 'nothing'}`);
   }
+  const c = await compose(arg, page);
+  console.log('\nWHOLE PAGE');
+  say(typeLed || c.wide >= 2, `${c.wide} full-width images (min 2)`);
+  say(c.big >= 96, `largest type is ${Math.round(c.big)}px (min 96px somewhere on the page)`);
+  say(c.heads < 3 || c.period / c.heads <= .34, `${c.period} of ${c.heads} headings end in a full stop (max a third)`);
+  say(c.heads < 4 || c.sameStart <= .6, `${Math.round(c.sameStart * 100)}% of headings start on the same vertical line (max 60%)`);
+  say(c.ratio >= 1.8, `tallest section is ${c.ratio.toFixed(1)}x the shortest (min 1.8x: dense and quiet must differ)`);
+  say(c.words <= 650, `${c.words} words on the page (max 650; long menus and listings may be collapsed)`);
+  const dir = (fs.existsSync(dm) && (fs.readFileSync(dm, 'utf8').match(/^Direction:\s*(.+)$/mi) || [])[1] || '').trim().toLowerCase();
   console.log('\nSAMENESS');
+  const used = Object.entries(reg).filter(([s, r]) => s !== arg && dir && r.direction === dir).length;
+  say(!!dir, `design.md names its Direction: ${dir || 'missing'}`); if (dir) say(used < 2, `direction "${dir}" already used ${used} times (max 2 sites)`);
   const others = Object.entries(reg).filter(([s]) => s !== arg).map(([, r]) => r), N = others.length + 1;
   const g = family(d.bodyGround || d.ground), f = face(d.face);
   const share = (k, val, q) => { const c = others.filter(o => o[k] === val).length + 1; say(c <= Math.max(2, Math.floor(q * N)), `${k} "${val}" on ${c} of ${N} sites (max ${Math.round(q * 100)}%)`); };
   share('ground', g, QUOTA.ground); share('face', f, QUOTA.face);
-  if (!code && process.argv.includes('--record')) { const p = await measure(arg, page, VP.phone); reg[arg] = { ground: g, face: f, desktop: { photo: d.photo, controls: d.controls, words: d.words, h1: d.h1 }, phone: { photo: p.photo, controls: p.controls, words: p.words, h1: p.h1 } }; fs.writeFileSync(regFile, JSON.stringify(reg, null, 1)); console.log('recorded in look-register.json'); }
+  if (!code && process.argv.includes('--record')) { const p = await measure(arg, page, VP.phone); reg[arg] = { direction: dir, ground: g, face: f, desktop: { photo: d.photo, controls: d.controls, words: d.words, h1: d.h1 }, phone: { photo: p.photo, controls: p.controls, words: p.words, h1: p.h1 } }; fs.writeFileSync(regFile, JSON.stringify(reg, null, 1)); console.log('recorded in look-register.json'); }
 }
 await browser.close(); server.close(); process.exit(code);

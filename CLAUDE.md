@@ -4,9 +4,10 @@ This repo produces **concept preview websites** for Bahamian businesses (the fir
 Each site is a sales asset: Balazs shows it to the owner to win a $500-$1,000+ rebuild contract.
 GitHub Pages serves the repo root, so `/<slug>/index.html` becomes `https://<owner>.github.io/<repo>/<slug>/`.
 
-## Read these two, in this order (30 Dec)
+## Read these, in this order (30 Dec)
 1. **`DESIGN.md`**: the design standard. It wins over GUIDE.md, every skill, playbook, checklist and job spec.
-2. **`RUN.md`**: the whole pipeline, from finding a business to the drafted email, and what each run does.
+2. **`design/HOW-CLAUDE-COMPOSES.md`** and the ONE file in `design/types/` for this trade.
+3. **`RUN.md`**: the budget and the whole pipeline, from finding a business to the drafted email, and what each run does.
 
 Everything else is a toolbox you open for one section when you need it: `.claude/skills/site-playbooks` (recipes), `art-director/references/imagery.md` (photo prompts),
 `craft-checklist.md` (polish), `site-factory/references/components.md` (concept label, SEO, fonts). Do not read them up front.
@@ -24,7 +25,7 @@ The queue orders by audit priority: A (SMEs with no site or a weak one), B (SMEs
 5. **Never open another site's source.** Do not read any other business's `factory/web/sites/<slug>/` or built `/<slug>/` code: generation 1 copied one reference site and every page came out the same. Design from your dealt direction and the award-level sites you study.
 6. **Research tools (unattended runs):** never use the WebFetch tool: it stops the session for a manual approval on every new domain. Read pages with the Firecrawl connector `firecrawl_scrape` (formats ["markdown","links","images"], onlyMainContent true) and search with `WebSearch` or `firecrawl_search`. The sandbox shell cannot reach the internet (except GitHub and package registries), so never curl. Do not try workarounds (mirrors, caches, proxies) for sites the tools refuse.
 7. **Images and 3D: real, never toy** (exact procedures in `.claude/skills/art-director/references/imagery.md`). Allowed sources: (a) image URLs seen verbatim on the business's own website or official social pages; (b) Wikimedia Commons photos of the real place under CC0, CC BY, CC BY-SA or public domain, credited with artist and licence on the page; (c) photoreal images generated in a Lovable asset project for this business, showing the trade and its subject, never presented as the client's own property, staff, rooms or boats, listed as "illustrative photography, replace with your own" in status and concept notes; (d) 3D that reads as real: the recipes in `.claude/skills/site-playbooks/recipes/` (photoreal ocean and sky, studio-lit objects, living photographs), GLB models from Higgsfield or img2threejs. Never hotlink Google Maps, TripAdvisor, Booking or news-site photos. Never stock libraries, placeholders, SVG drawings of scenes, buildings, vehicles or landscapes, or toy low-poly 3D.
-8. **Budget discipline.** Per business: at most ~12 research fetches/searches (rebuilds with an existing brief: about 6), plus the audit (about 2), imagery (Commons searches, one Lovable asset project of at most two rounds), look.mjs on 3 pages, up to three hero iterations, then one full build and at most two fix passes. Tier C businesses get a single-page concept and at most 5 research calls.
+8. **Budget discipline.** The table in `RUN.md` is the limit per business: no browser tools, five pictures, text checks first.
 9. **Only touch your own folders:** `factory/web/sites/<slug>/`, the built `/<slug>/`, `factory/briefs/<slug>.md`, `factory/status/<slug>.json`, `factory/directions/<slug>.json` and `factory/audit/<slug>.json` for the business you claimed. Never edit another business's folder. Never edit `prospects.json`.
 10. **Push after every business**, not at the end (`factory/tools/publish.sh <slug>`). If credits run out mid-batch, finished work must already be live.
 11. No em dashes (the "—" character) anywhere in site copy. Use commas, colons, or full stops.

@@ -1,3 +1,5 @@
+> **Superseded for design by `/design/types/`.** Use only for the SEO section and the names of code recipes.
+
 # Playbook: technology and security (IT, POS, web, alarms and CCTV, armoured transport, patrol)
 
 ## 1. The business and the buyer

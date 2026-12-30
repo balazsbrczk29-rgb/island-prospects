@@ -1,3 +1,5 @@
+> **Superseded for design by `/design/types/`.** Use only for the SEO section and the names of code recipes.
+
 # Playbook: hotel, resort, inn, lodge, beach club, guesthouse
 
 ## 1. The business and the buyer

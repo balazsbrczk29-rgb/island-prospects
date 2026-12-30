@@ -2,6 +2,8 @@
 Written after the job spec and before any code. Save as `factory/web/sites/<slug>/design.md`. Exact values only: a vague line here becomes a template on the page.
 
 Standard: v3
+Type file: design/types/<file>.md
+Direction: <name from the type file, or your own new one>
 Opening: O_
 Moment: <the one thing people will describe to a friend>
 (add `First screen: type-led` only for law, finance, institutions)
@@ -9,10 +11,12 @@ Moment: <the one thing people will describe to a friend>
 ## 1. Why someone wants this
 One sentence, in the customer's words. Then the one line on screen 1 (at most 9 words).
 
-## 2. References (opened in a browser today)
-- Reference: <url> | what I saw | the one decision I take | what I do not copy
-- Reference: <url> | ...
-- Their current site or social page: <url> | what works and stays | what fails
+## 2. The object, and the eight differences
+- The real thing this design starts from: <what, where it was seen>. Its three measurable properties: <proportion / colour / order / repetition / material> and what each one shapes on the page. (Not a costume.)
+- Opening · Axis · Scale jump (largest type divided by body) · Rhythm · How the list is shown · How you move · Ground · Voice: one answer each.
+- Different from the other sites of this type on at least five of the eight: <which, compared with `look-register.json`>.
+- Largest thing on the page: <what, px>. Smallest: <what, px>.
+- Mood words used in this document (warm, premium, elegant, modern, clean, refined): 0
 
 ## 3. Photographs (DESIGN.md section 5)
 | Slot | Source and class A/B/C/D | Native px | Crop and focus | Alt text |

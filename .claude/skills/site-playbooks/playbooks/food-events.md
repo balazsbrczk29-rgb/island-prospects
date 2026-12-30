@@ -1,3 +1,5 @@
+> **Superseded for design by `/design/types/`.** Use only for the SEO section and the names of code recipes.
+
 # Playbook: food, bakeries, rum cake, catering, restaurants, weddings and events
 
 ## 1. The business and the buyer
